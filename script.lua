@@ -20,7 +20,7 @@ local lp = Players.LocalPlayer
 -- ===== PENGATURAN (ganti sesuai punyamu) =====
 local ICON_BASE = "https://raw.githubusercontent.com/Dr6seven/universal-script/refs/heads/main/icon/"
 local TFA_ICON_BASE = "https://raw.githubusercontent.com/Dr6seven/throwforanimals/refs/heads/main/icon/"
-local DISCORD_LINK = "https://discord.gg/bVv8juvjj"
+local DISCORD_LINK = "https://discord.gg/qKe9p37GT"
 local WHATSAPP_LINK = "https://whatsapp.com/channel/0029Vb9Otue6buMKVH60uH2T"
 local OWNER_IDS = { [8925135775] = "Owner" }
 local COUNTER_BASE = "https://abacus.jasoncameron.dev"
